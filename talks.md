@@ -5,7 +5,11 @@
 <!-- -->
 
 **2026** <br/>
-- Observation of Chiral s-p Orbital Topological Edge States in Femtosecond Laser-Written Photonic Floquet Lattices, XLIX OSI Symposium, Frontiers in Optics and Photonics (FOP) 2026, Delhi, September 25 - 28, 2026
+- "Photonic Floquet topological lattices," 10th Young Investigators Meet on Quantum Condensed Matter Theory (YIMQCMT), SINP, Kolkata, 23-27 November 2026
+  
+- "Topological Transport in Photonic Lattices," Quantum Peeks 2026, Indian Institute of Technology (IIT) Mandi Himachal Pradesh, India, 14–18 November 2026
+
+- "Observation of Chiral s-p Orbital Topological Edge States in Femtosecond Laser-Written Photonic Floquet Lattices," XLIX OSI Symposium, Frontiers in Optics and Photonics (FOP) 2026, Delhi, September 25 - 28, 2026
   
 - "Photonic Topological Edge States and Solitons," research seminar at TIFR Hyderabad, 21 July 2026
 
