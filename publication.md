@@ -13,7 +13,7 @@
 
 - Trideb Shit, and Sebabrata Mukherjee, "Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays," <a href="https://doi.org/10.48550/arXiv.2612.39514" target="_blank">arXiv:2612.39514 (2026).</a>
 
-- Bhoomija Chaurasia, and Sebabrata Mukherjee, "Nonlinearity-Induced Suppression of Dissipation in Bath-Coupled Floquet Topological Insulators," <a href="https://arxiv.org/abs/2611.04752" target="_blank">arxiv.org:2611.04752 (2026).</a>
+- Bhoomija Chaurasia, and Sebabrata Mukherjee, "Nonlinearity-Induced Suppression of Dissipation in Bath-Coupled Floquet Topological Insulators," <a href="https://arxiv.org/abs/2611.04752" target="_blank">arxiv:2611.04752 (2026).</a>
 
 
 - Gayathry Rajeevan, and Sebabrata Mukherjee, "Observation of Unidirectional s-p Orbital Topological Edge States in Driven Photonic Lattices," <a href="https://arxiv.org/abs/2601.08914" target="_blank">arXiv:2601.08914 (2026)</a>,
@@ -21,25 +21,25 @@
 
 
 - Rishav Hui, Trideb Shit, Marco Di Liberto, Diptiman Sen, and Sebabrata Mukherjee, "Phase- and photon-number-dependent NOON-state localization in flat-band lattices," <a href="https://arxiv.org/abs/2508.21700" target="_blank">arXiv:2508.21700 (2025)</a>,
-<a href="https://doi.org/10.1103/grwm-1kj3" target="_blank"> Physical Review A **113**, 053527 (2026)</a>
+<a href="https://doi.org/10.1103/grwm-1kj3" target="_blank"> Physical Review A **113**, 053527 (2026).</a>
 
 
 - Avinash Tetarwal, Shailja Sharma, and Sebabrata Mukherjee, "Nonlinearity-induced Band Gap Transmission in Dispersive and Flat Band Photonic Lattices," <a href="https://arxiv.org/abs/2506.12586" target="_blank">arXiv:2506.12586 (2025)</a>, 
-<a href="https://doi.org/10.1364/OL.567606" target="_blank">Optics Letters **50**(15), 4626-4629 (2025) </a>
+<a href="https://doi.org/10.1364/OL.567606" target="_blank">Optics Letters **50**(15), 4626-4629 (2025). </a>
 
 - Abhinav Sinha, Trideb Shit, Avinash Tetarwal, Diptiman Sen, Sebabrata Mukherjee, "Probing Topological Anderson Transition in Quasiperiodic Photonic Lattices via Chiral Displacement and Wavelength Tuning," 
 <a href="https://arxiv.org/abs/2503.07175" target="_blank">arXiv:2503.07175 (2025),</a>
-<a href="https://doi.org/10.1103/9jjd-vbp1" target="_blank">Physical Review A **112**, 013512 (2025)</a>
+<a href="https://doi.org/10.1103/9jjd-vbp1" target="_blank">Physical Review A **112**, 013512 (2025). </a>
 
 - Gayathry Rajeevan and Sebabrata Mukherjee, "Nonlinear Switch and Spatial Lattice Solitons of Photonic s-p Orbitals," <a href="https://arxiv.org/abs/2408.03250" target="_blank">arXiv:2408.03250 (2024)</a>
-<a href="https://doi.org/10.1364/OL.546876" target="_blank">Optics Letters **50**(2), 297-300 (2025)</a>
+<a href="https://doi.org/10.1364/OL.546876" target="_blank">Optics Letters **50**(2), 297-300 (2025). </a>
 
 
 - Trideb Shit, Rishav Hui, Marco Di Liberto, Diptiman Sen, and Sebabrata Mukherjee, "Intensity Correlation Measurement to Simulate Two-body BICs and Probe Nonlinear Discrete Breathers," <a href="https://arxiv.org/abs/2402.18340" target="_blank">arXiv:2402.18340 (2024)</a>,
-[Supplementary movies](TS_Correlation_2024.md), <a href="https://doi.org/10.1103/PhysRevA.111.053515" target="_blank">Physical Review A **111**, 053515 (2025)</a>
+[Supplementary movies](TS_Correlation_2024.md), <a href="https://doi.org/10.1103/PhysRevA.111.053515" target="_blank">Physical Review A **111**, 053515 (2025). </a>
 
 
-- Christina Jörg, Marius Jürgensen, Sebabrata Mukherjee, and Mikael C. Rechtsman, "Optical control of topological end states via soliton formation in a 1D lattice," <a href="https://doi.org/10.1515/nanoph-2024-0401" target="_blank">Nanophotonics **14**(6), 769-775 (2025)</a>
+- Christina Jörg, Marius Jürgensen, Sebabrata Mukherjee, and Mikael C. Rechtsman, "Optical control of topological end states via soliton formation in a 1D lattice," <a href="https://doi.org/10.1515/nanoph-2024-0401" target="_blank">Nanophotonics **14**(6), 769-775 (2025). </a>
 
 
 
@@ -57,9 +57,9 @@ Science Advances **9**, 42 eadj0360 (2023)](https://www.science.org/doi/10.1126/
     
 <!-- **2021** -->
 <br/> [<img align="right" src="imageN/thumbnails/keyimage_F.png" width="140"/>](https://doi.org/10.1103/PhysRevX.11.041057)
-- Sebabrata Mukherjee and Mikael C. Rechtsman, "Observation of unidirectional solitonlike edge states in nonlinear Floquet topological insulators," <a href="https://doi.org/10.1103/PhysRevX.11.041057" target="_blank">Physical Review X **11**, 041057 (2021)</a>   
+- Sebabrata Mukherjee and Mikael C. Rechtsman, "Observation of unidirectional solitonlike edge states in nonlinear Floquet topological insulators," <a href="https://doi.org/10.1103/PhysRevX.11.041057" target="_blank">Physical Review X **11**, 041057 (2021).</a>   
    
-- Marius Jürgensen, Sebabrata Mukherjee, and Mikael C. Rechtsman "Quantized nonlinear Thouless pumping," <a href="https://doi.org/10.1038/s41586-021-03688-9" target="_blank">Nature **596**, 63-67 (2021)</a>
+- Marius Jürgensen, Sebabrata Mukherjee, and Mikael C. Rechtsman "Quantized nonlinear Thouless pumping," <a href="https://doi.org/10.1038/s41586-021-03688-9" target="_blank">Nature **596**, 63-67 (2021).</a>
   
 
 
