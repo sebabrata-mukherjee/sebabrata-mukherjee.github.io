@@ -11,6 +11,8 @@
   
 <!--**Recent** <br/> -->
 
+- Trideb Shit, and Sebabrata Mukherjee, "Realization of a Hofstadter Lattice with Counterpropagating Topological Edge States in Laser-Written Optical Waveguide Arrays," <a href="https://doi.org/10.48550/arXiv.2612.39514" target="_blank">	arXiv:2612.39514 (2026)</a>
+
 - Bhoomija Chaurasia, and Sebabrata Mukherjee, "Nonlinearity-Induced Suppression of Dissipation in Bath-Coupled Floquet Topological Insulators," <a href="https://arxiv.org/abs/2611.04752" target="_blank">arxiv.org:2611.04752 (2026)</a>
 
 
