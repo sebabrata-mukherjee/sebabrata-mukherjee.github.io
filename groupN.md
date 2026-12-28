@@ -50,6 +50,7 @@ Phone: +91 80 2293 2065 (office)
 
 > **Interns:**  <br />
 
+> - Sambuddha Chakrabarti, Winter internship, 2026, *pursuing BS-MS at Indian Association for the Cultivation of Science, Kolkata*<br />
 > - Anamitra Giri, Summer internship, 2025, *pursuing MSc at IIT Kharagpur* <br />
 > - Mrinmoy Das, Summer internship, 2025, *pursuing MSc at IIT Kharagpur* <br />
 > - Maitri Ganguli, (Int-PhD, May-July 2023), *pursuing PhD at University of Illinois Urbana Champaign* <br />
